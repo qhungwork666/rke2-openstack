@@ -348,29 +348,3 @@ or:
 ```hcl
 kubernetes_version = "v1.35.4+rke2r1"
 ```
-
----
-
-## Security Notes
-
-Before pushing this repository to GitHub:
-
-- Do not commit real Rancher API tokens.
-- Do not commit OpenStack passwords.
-- Do not commit private SSH keys such as `demo.pem`.
-- Prefer environment variables or a secrets manager for sensitive values.
-- Add sensitive files to `.gitignore`.
-
-Example:
-
-```gitignore
-*.pem
-*.key
-*.tfstate
-*.tfstate.*
-.terraform/
-terraform.tfvars
-*.tfvars.json
-```
-
-Use a sanitized example file such as `terraform.tfvars.example` for configuration templates.
